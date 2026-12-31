@@ -1,3 +1,3 @@
 git add .
-git commit -m ë³€ìˆ˜
+git commit -m º¯¼ö
 git push
